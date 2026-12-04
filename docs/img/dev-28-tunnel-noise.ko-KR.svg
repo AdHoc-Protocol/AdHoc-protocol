@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" width="980" height="430" role="img" aria-labelledby="dev28tunnelnoise-t dev28tunnelnoise-d">
+<title id="dev28tunnelnoise-t">읽으면 안 되는 릴레이: 터널 안의 Noise</title>
+<desc id="dev28tunnelnoise-d">A device, a broker that relays, and a cloud host. Each physical leg, device to broker and broker to cloud, may run Noise of its own, which ends at the broker. Inside, a tunnel of the virtual connection from the device to the cloud runs a Noise handshake of its own; the broker forwards its records with no key, so it can neither read nor change them. [Noise] on the virtual connection seals each tunnel; the region The keys of Noise of the tunnel, noise_keys(tunnel_id, carrier), returns its keys, asked once on both ends; with no keys the tunnel is refused. A record changed, dropped or replayed on the way ends that tunnel only; the carrier and its other tunnels go on.</desc>
+<rect width="980" height="430" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif">
+<text xml:space="preserve" x="24" y="36" font-size="16" fill="#e8eaed" font-weight="700">읽으면 안 되는 릴레이: 터널 안의 Noise</text>
+<text xml:space="preserve" x="24" y="56" font-size="12" fill="#9aa0a6">홉별 Noise는 각 와이어를, 터널 안의 Noise는 대화를 보호합니다. 둘은 겹쳐 쓸 수 있습니다</text>
+<rect x="30" y="90" width="150" height="70" rx="8" fill="#26382c" stroke="#6fbf7f" stroke-width="1.6"/>
+<text xml:space="preserve" x="105" y="122" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">장치</text>
+<text xml:space="preserve" x="105" y="139" font-size="12" fill="#9aa0a6" text-anchor="middle">한쪽 끝</text>
+<rect x="415" y="90" width="150" height="210" rx="8" fill="#30343a" stroke="#8c9198" stroke-width="1.6"/>
+<text xml:space="preserve" x="490" y="114" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">브로커</text>
+<text xml:space="preserve" x="490" y="131" font-size="12" fill="#9aa0a6" text-anchor="middle">릴레이</text>
+<rect x="800" y="90" width="150" height="70" rx="8" fill="#26382c" stroke="#6fbf7f" stroke-width="1.6"/>
+<text xml:space="preserve" x="875" y="122" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">클라우드</text>
+<text xml:space="preserve" x="875" y="139" font-size="12" fill="#9aa0a6" text-anchor="middle">다른 쪽 끝</text>
+<rect x="180" y="116" width="235" height="20" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.2"/>
+<text xml:space="preserve" x="297" y="130" font-size="11.5" fill="#e8eaed" text-anchor="middle">Noise, 홉별</text>
+<rect x="565" y="116" width="235" height="20" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.2"/>
+<text xml:space="preserve" x="682" y="130" font-size="11.5" fill="#e8eaed" text-anchor="middle">Noise, 홉별</text>
+<text xml:space="preserve" x="490" y="160" font-size="12" fill="#9aa0a6" text-anchor="middle">두 홉의</text>
+<text xml:space="preserve" x="490" y="176" font-size="12" fill="#9aa0a6" text-anchor="middle">키를 가짐</text>
+<line x1="105.0" y1="160.0" x2="105.0" y2="240.0" stroke="#b58cf0" stroke-width="2.6" stroke-dasharray="7 5"/>
+<line x1="875.0" y1="160.0" x2="875.0" y2="240.0" stroke="#b58cf0" stroke-width="2.6" stroke-dasharray="7 5"/>
+<line x1="105.0" y1="240.0" x2="875.0" y2="240.0" stroke="#b58cf0" stroke-width="2.6" stroke-dasharray="7 5"/>
+<text xml:space="preserve" x="270" y="232" font-size="12" fill="#e8eaed" text-anchor="middle">터널 안의 Noise: 장치에서 클라우드까지</text>
+<rect x="415" y="230" width="150" height="20" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text xml:space="preserve" x="490" y="244" font-size="11.5" fill="#e8eaed" text-anchor="middle">봉인된 레코드</text>
+<text xml:space="preserve" x="490" y="274" font-size="12" fill="#f2c14e" text-anchor="middle">레코드 전달:</text>
+<text xml:space="preserve" x="490" y="290" font-size="12" fill="#f2c14e" text-anchor="middle">터널 키 없음</text>
+<text xml:space="preserve" x="490" y="326" font-size="12" fill="#f2c14e" text-anchor="middle" font-family="Consolas,Malgun Gothic,DejaVu Sans Mono,monospace">터널의 [Noise]: noise_keys( tunnel_id, carrier ) → 키</text>
+<text xml:space="preserve" x="490" y="344" font-size="12" fill="#9aa0a6" text-anchor="middle">새 터널마다 양 끝에서 한 번 호출, 키가 없으면 터널 거부</text>
+<rect x="250" y="362" width="480" height="52" rx="8" fill="#4a2a2a" stroke="#e06c6c" stroke-width="1.6"/>
+<text xml:space="preserve" x="490" y="384" font-size="12" fill="#e8eaed" text-anchor="middle">레코드가 바뀌거나 누락되거나 재생되면 이 터널만 끝남:</text>
+<text xml:space="preserve" x="490" y="399" font-size="12" fill="#f2b8b5" text-anchor="middle">운반 연결과 그 밖의 터널은 계속됨</text>
+</g>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" role="img" aria-labelledby="dev28keyrotation-t dev28keyrotation-d">
+<title id="dev28keyrotation-t">Une nouvelle clé pour le serveur</title>
+<desc id="dev28keyrotation-d">Two timelines. Two listeners for a while: the old key serves port 7000 while a new key starts on port 7001; old clients keep dialing 7000, updated clients dial 7001; when the old clients are gone port 7000 closes. A client that knows both keys: the connection runs Noise XX, and the server&#39;s region noise_keys gives its old secret, then the new one; the clients, updated first, accept either key in their region noise_peer, so both before and after the switch they connect. A key that leaked is changed at once, and the clients that pin it stop connecting.</desc>
+<rect width="980" height="420" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif">
+<text xml:space="preserve" x="24" y="36" font-size="16" fill="#e8eaed" font-weight="700">Une nouvelle clé pour le serveur</text>
+<text xml:space="preserve" x="24" y="56" font-size="12" fill="#9aa0a6">Un client épingle une clé : la changer sous NK exclut tout client pas encore mis à jour. Deux solutions</text>
+<text xml:space="preserve" x="24" y="96" font-size="13" fill="#e8eaed" font-weight="700">Deux écouteurs pendant un temps</text>
+<text xml:space="preserve" x="24" y="128" font-size="12" fill="#9aa0a6">anciens clients</text>
+<text xml:space="preserve" x="24" y="163" font-size="12" fill="#9aa0a6">clients mis à jour</text>
+<rect x="220" y="112" width="480" height="24" rx="4" fill="#4a3a26" stroke="#f2a44e" stroke-width="1.2"/>
+<text xml:space="preserve" x="232" y="128" font-size="12" fill="#e8eaed">port 7000 : l'ancienne clé</text>
+<rect x="420" y="147" width="530" height="24" rx="4" fill="#26382c" stroke="#6fbf7f" stroke-width="1.2"/>
+<text xml:space="preserve" x="432" y="163" font-size="12" fill="#e8eaed">port 7001 : la nouvelle clé</text>
+<line x1="130.0" y1="124.0" x2="208.0" y2="124.0" stroke="#8c9198" stroke-width="1.8"/>
+<polygon points="216.0,124.0 206.0,118.5 206.0,129.5" fill="#8c9198"/>
+<line x1="160.0" y1="159.0" x2="408.0" y2="159.0" stroke="#8c9198" stroke-width="1.8"/>
+<polygon points="416.0,159.0 406.0,153.5 406.0,164.5" fill="#8c9198"/>
+<line x1="420.0" y1="104.0" x2="420.0" y2="184.0" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text xml:space="preserve" x="420" y="200" font-size="12" fill="#f2c14e" text-anchor="middle">la nouvelle clé, sur un nouveau port</text>
+<line x1="700.0" y1="104.0" x2="700.0" y2="184.0" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text xml:space="preserve" x="700" y="200" font-size="12" fill="#f2c14e" text-anchor="middle">plus d'anciens clients : 7000 se ferme</text>
+<text xml:space="preserve" x="24" y="252" font-size="13" fill="#e8eaed" font-weight="700">Un client qui connaît les deux clés</text>
+<text xml:space="preserve" x="24" y="270" font-size="12" fill="#b58cf0" font-family="Consolas,DejaVu Sans Mono,monospace">Noise XX</text>
+<text xml:space="preserve" x="24" y="288" font-size="12" fill="#9aa0a6">serveur</text>
+<text xml:space="preserve" x="24" y="323" font-size="12" fill="#9aa0a6">clients</text>
+<rect x="220" y="272" width="340" height="24" rx="4" fill="#4a3a26" stroke="#f2a44e" stroke-width="1.2"/>
+<text xml:space="preserve" x="232" y="288" font-size="12" fill="#e8eaed" font-family="Consolas,DejaVu Sans Mono,monospace">noise_keys : l'ancien secret</text>
+<rect x="560" y="272" width="390" height="24" rx="4" fill="#26382c" stroke="#6fbf7f" stroke-width="1.2"/>
+<text xml:space="preserve" x="572" y="288" font-size="12" fill="#e8eaed" font-family="Consolas,DejaVu Sans Mono,monospace">noise_keys : le nouveau secret</text>
+<rect x="220" y="307" width="730" height="24" rx="4" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.2"/>
+<text xml:space="preserve" x="232" y="323" font-size="11.5" fill="#e8eaed" font-family="Consolas,DejaVu Sans Mono,monospace">noise_peer : key == OLD || key == NEW, mis à jour d'abord, avant la bascule</text>
+<line x1="560.0" y1="262.0" x2="560.0" y2="344.0" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text xml:space="preserve" x="560" y="360" font-size="12" fill="#f2c14e" text-anchor="middle">la bascule : chaque client se connecte toujours</text>
+<line x1="220.0" y1="380.0" x2="942.0" y2="380.0" stroke="#4a4a4a" stroke-width="1.2"/>
+<polygon points="950.0,380.0 940.0,374.5 940.0,385.5" fill="#4a4a4a"/>
+<text xml:space="preserve" x="940" y="372" font-size="12" fill="#9aa0a6" text-anchor="end">temps</text>
+<text xml:space="preserve" x="24" y="406" font-size="12" fill="#9aa0a6">Une clé qui a fuité est changée tout de suite : les clients qui l'épinglent encore ne se connectent plus, et c'est le but.</text>
+</g>
+</svg>

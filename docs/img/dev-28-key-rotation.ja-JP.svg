@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" role="img" aria-labelledby="dev28keyrotation-t dev28keyrotation-d">
+<title id="dev28keyrotation-t">サーバーの新しい鍵</title>
+<desc id="dev28keyrotation-d">Two timelines. Two listeners for a while: the old key serves port 7000 while a new key starts on port 7001; old clients keep dialing 7000, updated clients dial 7001; when the old clients are gone port 7000 closes. A client that knows both keys: the connection runs Noise XX, and the server&#39;s region noise_keys gives its old secret, then the new one; the clients, updated first, accept either key in their region noise_peer, so both before and after the switch they connect. A key that leaked is changed at once, and the clients that pin it stop connecting.</desc>
+<rect width="980" height="420" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,Yu Gothic UI,Meiryo,Hiragino Sans,Noto Sans CJK JP,DejaVu Sans,Helvetica,Arial,sans-serif">
+<text xml:space="preserve" x="24" y="36" font-size="16" fill="#e8eaed" font-weight="700">サーバーの新しい鍵</text>
+<text xml:space="preserve" x="24" y="56" font-size="12" fill="#9aa0a6">クライアントは鍵を 1 つ固定します。NK で鍵を変えると、未更新のクライアントはすべて接続できません。方法は 2 つ</text>
+<text xml:space="preserve" x="24" y="96" font-size="13" fill="#e8eaed" font-weight="700">一時的に 2 つのリスナー</text>
+<text xml:space="preserve" x="24" y="128" font-size="12" fill="#9aa0a6">古いクライアント</text>
+<text xml:space="preserve" x="24" y="163" font-size="12" fill="#9aa0a6">更新済みのクライアント</text>
+<rect x="220" y="112" width="480" height="24" rx="4" fill="#4a3a26" stroke="#f2a44e" stroke-width="1.2"/>
+<text xml:space="preserve" x="232" y="128" font-size="12" fill="#e8eaed">ポート 7000：古い鍵</text>
+<rect x="420" y="147" width="530" height="24" rx="4" fill="#26382c" stroke="#6fbf7f" stroke-width="1.2"/>
+<text xml:space="preserve" x="432" y="163" font-size="12" fill="#e8eaed">ポート 7001：新しい鍵</text>
+<line x1="130.0" y1="124.0" x2="208.0" y2="124.0" stroke="#8c9198" stroke-width="1.8"/>
+<polygon points="216.0,124.0 206.0,118.5 206.0,129.5" fill="#8c9198"/>
+<line x1="160.0" y1="159.0" x2="408.0" y2="159.0" stroke="#8c9198" stroke-width="1.8"/>
+<polygon points="416.0,159.0 406.0,153.5 406.0,164.5" fill="#8c9198"/>
+<line x1="420.0" y1="104.0" x2="420.0" y2="184.0" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text xml:space="preserve" x="420" y="200" font-size="12" fill="#f2c14e" text-anchor="middle">新しい鍵を新しいポートで</text>
+<line x1="700.0" y1="104.0" x2="700.0" y2="184.0" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text xml:space="preserve" x="700" y="200" font-size="12" fill="#f2c14e" text-anchor="middle">古いクライアントがいなくなる：7000 を閉じる</text>
+<text xml:space="preserve" x="24" y="252" font-size="13" fill="#e8eaed" font-weight="700">両方の鍵を知るクライアント</text>
+<text xml:space="preserve" x="24" y="270" font-size="12" fill="#b58cf0" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">Noise XX</text>
+<text xml:space="preserve" x="24" y="288" font-size="12" fill="#9aa0a6">サーバー</text>
+<text xml:space="preserve" x="24" y="323" font-size="12" fill="#9aa0a6">クライアント</text>
+<rect x="220" y="272" width="340" height="24" rx="4" fill="#4a3a26" stroke="#f2a44e" stroke-width="1.2"/>
+<text xml:space="preserve" x="232" y="288" font-size="12" fill="#e8eaed" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">noise_keys：古い秘密鍵</text>
+<rect x="560" y="272" width="390" height="24" rx="4" fill="#26382c" stroke="#6fbf7f" stroke-width="1.2"/>
+<text xml:space="preserve" x="572" y="288" font-size="12" fill="#e8eaed" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">noise_keys：新しい秘密鍵</text>
+<rect x="220" y="307" width="730" height="24" rx="4" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.2"/>
+<text xml:space="preserve" x="232" y="323" font-size="11.5" fill="#e8eaed" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">noise_peer：key == OLD || key == NEW。切り替えより前に更新</text>
+<line x1="560.0" y1="262.0" x2="560.0" y2="344.0" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text xml:space="preserve" x="560" y="360" font-size="12" fill="#f2c14e" text-anchor="middle">切り替え：すべてのクライアントが接続できる</text>
+<line x1="220.0" y1="380.0" x2="942.0" y2="380.0" stroke="#4a4a4a" stroke-width="1.2"/>
+<polygon points="950.0,380.0 940.0,374.5 940.0,385.5" fill="#4a4a4a"/>
+<text xml:space="preserve" x="940" y="372" font-size="12" fill="#9aa0a6" text-anchor="end">時間</text>
+<text xml:space="preserve" x="24" y="406" font-size="12" fill="#9aa0a6">漏洩した鍵はすぐに変更します。その鍵を固定したままのクライアントは接続できなくなります。それが目的です。</text>
+</g>
+</svg>

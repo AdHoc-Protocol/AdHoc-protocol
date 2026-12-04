@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" width="980" height="300" role="img" aria-labelledby="dev28tlsonly-t dev28tlsonly-d">
+<title id="dev28tlsonly-t">다른 사람의 TLS 서비스: TLS만</title>
+<desc id="dev28tlsonly-d">Your client, with your bytes over WebSocket or TCP over TLS 1.3, trusting the system's roots or a function of your own, connects to someone else's service, which has a certificate for api.example.com and no Noise. The name in the certificate is checked. The call is connectTls with the address, the name and the ALPN, on a connection with no [Noise]. Rust, C, C++, Swift and Dart reach the system's roots on Windows only; elsewhere they need a trust function.</desc>
+<rect width="980" height="300" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif">
+<text xml:space="preserve" x="24" y="36" font-size="16" fill="#e8eaed" font-weight="700">다른 사람의 TLS 서비스: TLS만</text>
+<text xml:space="preserve" x="24" y="56" font-size="12" fill="#9aa0a6">사이트, 표준 WebSocket 서버나 클라이언트, API: 상대 쪽에 Noise가 없음</text>
+<rect x="30" y="80" width="270" height="150" rx="8" fill="#30343a" stroke="#8c9198" stroke-width="1.6"/>
+<text xml:space="preserve" x="165" y="102" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">사용자 클라이언트</text>
+<rect x="45" y="114" width="240" height="26" rx="4" fill="#232323" stroke="#4a4a4a" stroke-width="1.2"/>
+<text xml:space="preserve" x="165" y="131" font-size="12" fill="#e8eaed" text-anchor="middle">사용자 바이트</text>
+<rect x="45" y="148" width="240" height="26" rx="4" fill="#232323" stroke="#4a4a4a" stroke-width="1.2"/>
+<text xml:space="preserve" x="165" y="165" font-size="12" fill="#e8eaed" text-anchor="middle">WebSocket 또는 TCP</text>
+<rect x="45" y="182" width="240" height="26" rx="4" fill="#2f4560" stroke="#6f9fd8" stroke-width="1.2"/>
+<text xml:space="preserve" x="165" y="199" font-size="12" fill="#e8eaed" text-anchor="middle">TLS 1.3</text>
+<rect x="680" y="80" width="270" height="150" rx="8" fill="#30343a" stroke="#8c9198" stroke-width="1.6"/>
+<text xml:space="preserve" x="815" y="137" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">상대 서비스</text>
+<text xml:space="preserve" x="815" y="154" font-size="12" fill="#9aa0a6" text-anchor="middle">인증서 대상:</text>
+<text xml:space="preserve" x="815" y="169" font-size="12" fill="#f2c14e" text-anchor="middle" font-family="Consolas,Malgun Gothic,DejaVu Sans Mono,monospace">api.example.com</text>
+<text xml:space="preserve" x="815" y="184" font-size="12" fill="#9aa0a6" text-anchor="middle">Noise 없음</text>
+<rect x="300" y="186" width="380" height="18" fill="#2f4560" stroke="#6f9fd8" stroke-width="1.2"/>
+<text xml:space="preserve" x="490" y="170" font-size="12" fill="#e8eaed" text-anchor="middle">TLS: 인증서의 이름을 검사</text>
+<text xml:space="preserve" x="490" y="236" font-size="11.5" fill="#f2c14e" text-anchor="middle" font-family="Consolas,Malgun Gothic,DejaVu Sans Mono,monospace">connectTls( address, "api.example.com", alpn, ms, cb )</text>
+<text xml:space="preserve" x="24" y="260" font-size="12" fill="#9aa0a6">신뢰: 시스템 루트 인증서, 또는 사용자 함수 Chain.trust. Rust, C, C++, Swift, Dart는 Windows에서만 시스템 루트 인증서를 사용합니다:</text>
+<text xml:space="preserve" x="24" y="278" font-size="12" fill="#9aa0a6">다른 곳에서는 신뢰 함수를 주세요. 주지 않으면 모든 서버를 거부합니다.</text>
+</g>
+</svg>

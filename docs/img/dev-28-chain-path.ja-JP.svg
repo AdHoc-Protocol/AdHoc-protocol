@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 490" width="980" height="490" role="img" aria-labelledby="dev28chainpath-t dev28chainpath-d">
+<title id="dev28chainpath-t">チェーンを通した送信と受信</title>
+<desc id="dev28chainpath-d">Sending: the generated code serializes packs into the buffer past the room left for headers; each layer notes its step - Noise seals records, WebSocket writes the frame header and on a client masks, TLS seals the record; one native call runs the steps in order, in place; one write sends the buffer as it is. Receiving: one read fills the receive buffer; one native call opens the TLS records, cuts the frames, unmasks and opens the Noise records in place; a table says where the pieces of plaintext lie, with no copy to join them; the generated code reads the packs from the pieces. Control frames go to the WebSocket decoder; a record longer than the buffer takes a whole-record buffer of the loop's pool while it lasts; the only bytes moved are those of a Noise record cut by the edge of a frame or a TLS record.</desc>
+<rect width="980" height="490" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,Yu Gothic UI,Meiryo,Hiragino Sans,Noto Sans CJK JP,DejaVu Sans,Helvetica,Arial,sans-serif">
+<text xml:space="preserve" x="24" y="36" font-size="16" fill="#e8eaed" font-weight="700">チェーンを通した送信と受信</text>
+<text xml:space="preserve" x="24" y="56" font-size="12" fill="#9aa0a6">レイヤーは自分の言語で選ぶ。バイトの処理は、方向ごとにバッファー 1 つにつき 1 回のネイティブ呼び出し</text>
+<text xml:space="preserve" x="24" y="86" font-size="13" fill="#e8eaed" font-weight="700">送信</text>
+<rect x="24" y="96" width="210" height="118" rx="8" fill="#232323" stroke="#4a4a4a" stroke-width="1.6"/>
+<text xml:space="preserve" x="129" y="120" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">1. シリアル化</text>
+<text xml:space="preserve" x="38" y="144" font-size="11.5" fill="#e8eaed">生成されたコードが pack を</text>
+<text xml:space="preserve" x="38" y="159" font-size="11.5" fill="#e8eaed">バッファーに書き込む。ヘッダー</text>
+<text xml:space="preserve" x="38" y="174" font-size="11.5" fill="#e8eaed">用に空けた領域の後ろへ</text>
+<line x1="234.0" y1="155.0" x2="256.0" y2="155.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="264.0,155.0 254.0,149.5 254.0,160.5" fill="#8c9198"/>
+<rect x="264" y="96" width="210" height="118" rx="8" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.6"/>
+<text xml:space="preserve" x="369" y="120" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">2. ステップを記録</text>
+<text xml:space="preserve" x="278" y="144" font-size="11.5" fill="#e8eaed">Noise：レコードを封印</text>
+<text xml:space="preserve" x="278" y="159" font-size="11.5" fill="#e8eaed">WebSocket：フレームヘッダー、</text>
+<text xml:space="preserve" x="278" y="174" font-size="11.5" fill="#e8eaed">  クライアントではマスク</text>
+<text xml:space="preserve" x="278" y="189" font-size="11.5" fill="#e8eaed">TLS：レコードを封印</text>
+<line x1="474.0" y1="155.0" x2="496.0" y2="155.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="504.0,155.0 494.0,149.5 494.0,160.5" fill="#8c9198"/>
+<rect x="504" y="96" width="210" height="118" rx="8" fill="#26382c" stroke="#6fbf7f" stroke-width="1.6"/>
+<text xml:space="preserve" x="609" y="120" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">3. 1 回のネイティブ呼び出し</text>
+<text xml:space="preserve" x="518" y="144" font-size="11.5" fill="#e8eaed">ステップを順に実行、</text>
+<text xml:space="preserve" x="518" y="159" font-size="11.5" fill="#e8eaed">バッファー内でその場で</text>
+<line x1="714.0" y1="155.0" x2="736.0" y2="155.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="744.0,155.0 734.0,149.5 734.0,160.5" fill="#8c9198"/>
+<rect x="744" y="96" width="210" height="118" rx="8" fill="#30343a" stroke="#8c9198" stroke-width="1.6"/>
+<text xml:space="preserve" x="849" y="120" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">4. 1 回の書き込み</text>
+<text xml:space="preserve" x="758" y="144" font-size="11.5" fill="#e8eaed">バッファーをそのまま</text>
+<text xml:space="preserve" x="758" y="159" font-size="11.5" fill="#e8eaed">ソケットへ</text>
+<text xml:space="preserve" x="24" y="260" font-size="13" fill="#e8eaed" font-weight="700">受信</text>
+<rect x="24" y="270" width="210" height="118" rx="8" fill="#30343a" stroke="#8c9198" stroke-width="1.6"/>
+<text xml:space="preserve" x="129" y="294" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">1. 1 回の読み取り</text>
+<text xml:space="preserve" x="38" y="318" font-size="11.5" fill="#e8eaed">ソケットが</text>
+<text xml:space="preserve" x="38" y="333" font-size="11.5" fill="#e8eaed">受信バッファーを満たす</text>
+<line x1="234.0" y1="329.0" x2="256.0" y2="329.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="264.0,329.0 254.0,323.5 254.0,334.5" fill="#8c9198"/>
+<rect x="264" y="270" width="210" height="118" rx="8" fill="#26382c" stroke="#6fbf7f" stroke-width="1.6"/>
+<text xml:space="preserve" x="369" y="294" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">2. 1 回のネイティブ呼び出し</text>
+<text xml:space="preserve" x="278" y="318" font-size="11.5" fill="#e8eaed">TLS レコードを開き、フレーム</text>
+<text xml:space="preserve" x="278" y="333" font-size="11.5" fill="#e8eaed">を切り出し、マスクを解除し、</text>
+<text xml:space="preserve" x="278" y="348" font-size="11.5" fill="#e8eaed">Noise レコードを開く：その場で</text>
+<line x1="474.0" y1="329.0" x2="496.0" y2="329.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="504.0,329.0 494.0,323.5 494.0,334.5" fill="#8c9198"/>
+<rect x="504" y="270" width="210" height="118" rx="8" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.6"/>
+<text xml:space="preserve" x="609" y="294" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">3. 断片</text>
+<text xml:space="preserve" x="518" y="318" font-size="11.5" fill="#e8eaed">平文の位置を示すテーブル：</text>
+<text xml:space="preserve" x="518" y="333" font-size="11.5" fill="#e8eaed">断片をつなぐための</text>
+<text xml:space="preserve" x="518" y="348" font-size="11.5" fill="#e8eaed">コピーはなし</text>
+<line x1="714.0" y1="329.0" x2="736.0" y2="329.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="744.0,329.0 734.0,323.5 734.0,334.5" fill="#8c9198"/>
+<rect x="744" y="270" width="210" height="118" rx="8" fill="#232323" stroke="#4a4a4a" stroke-width="1.6"/>
+<text xml:space="preserve" x="849" y="294" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">4. 解析</text>
+<text xml:space="preserve" x="758" y="318" font-size="11.5" fill="#e8eaed">生成されたコードが</text>
+<text xml:space="preserve" x="758" y="333" font-size="11.5" fill="#e8eaed">断片から pack を読む</text>
+<text xml:space="preserve" x="24" y="414" font-size="12" fill="#9aa0a6">· 制御フレーム（ping、close）は WebSocket デコーダーへ</text>
+<text xml:space="preserve" x="24" y="431" font-size="12" fill="#9aa0a6">· バッファーより長いレコードは、その間だけループのプールからレコード全体用のバッファーを使う</text>
+<text xml:space="preserve" x="24" y="448" font-size="12" fill="#9aa0a6">· 移動するバイトは、フレームまたは TLS レコードの境界で切れた Noise レコードだけ</text>
+<text xml:space="preserve" x="24" y="474" font-size="11.5" fill="#9aa0a6">Java、C#、Rust、C、C++、Swift、Python、Dart：BoringSSL 上の adhoc-crypto。   Go：crypto/tls、レコードごとにコピーが 1 回多い。   TypeScript：プラットフォームの TLS、Noise は WebAssembly。</text>
+</g>
+</svg>

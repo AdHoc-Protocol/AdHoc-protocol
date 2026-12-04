@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" role="img" aria-labelledby="title desc">
+<title id="title">Due varchi</title>
+<desc id="desc">A horizontal track from MyProtocol.cs to the generated code, through two gates. Gate 1, the C# compiler (Roslyn): the errors your IDE shows as you type - for example a misspelled host in Connects&lt;Sensor, Colector&gt; is an unknown type. Gate 2, the AdHoc rules, checked by AdHocAgent on your machine, where the first error stops: for example both sides leading one state, a state claiming a pack twice, MinMax(5, 5) as a range of a single value, A(1_000, 1_100) as a varint whose span fits one byte. A dashed boundary after gate 2: nothing leaves your machine until the description passes. At the end, the generated code for every host; a note under it: both ends of a connection come from one declaration, so a type mismatch between two hosts cannot be written.</desc>
+<rect width="960" height="310" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif">
+<rect x="24" y="88" width="130" height="44" rx="6" fill="#3a2c20" stroke="#e8833a" stroke-width="1.4"/><text x="89" y="114.7" font-size="13" fill="#e8eaed" text-anchor="middle">MyProtocol.cs</text>
+<rect x="190" y="70" width="220" height="80" rx="6" fill="#2a2a2a" stroke="#8c9198" stroke-width="1.4"/>
+<circle cx="210" cy="92" r="10" fill="#8c9198"/><text data-ok="1" x="210" y="96.5" font-size="13" fill="#1e1e1e" text-anchor="middle" font-weight="700">1</text>
+<text x="228" y="97" font-size="13" fill="#e8eaed" font-weight="700">compilatore C#</text>
+<text x="300" y="120" font-size="12" fill="#e8eaed" text-anchor="middle">Roslyn - gli errori che l'IDE</text>
+<text x="300" y="136" font-size="12" fill="#e8eaed" text-anchor="middle">mostra mentre scrivi</text>
+<rect x="446" y="70" width="230" height="80" rx="6" fill="#2a2a2a" stroke="#8c9198" stroke-width="1.4"/>
+<circle cx="466" cy="92" r="10" fill="#8c9198"/><text data-ok="1" x="466" y="96.5" font-size="13" fill="#1e1e1e" text-anchor="middle" font-weight="700">2</text>
+<text x="484" y="97" font-size="13" fill="#e8eaed" font-weight="700">regole AdHoc</text>
+<text x="561" y="120" font-size="12" fill="#e8eaed" text-anchor="middle">AdHocAgent, sulla tua</text>
+<text x="561" y="136" font-size="12" fill="#e8eaed" text-anchor="middle">macchina: il primo errore ferma</text>
+<rect x="780" y="88" width="156" height="44" rx="6" fill="#3d3520" stroke="#f2c14e" stroke-width="1.4"/><text x="858" y="106.2" font-size="13" fill="#e8eaed" text-anchor="middle">codice generato</text><text x="858" y="123.2" font-size="13" fill="#e8eaed" text-anchor="middle">per ogni host</text>
+<path d="M155 110 L182 110" fill="none" stroke="#4fb3ff" stroke-width="2" stroke-linejoin="round"/><path d="M189 110 L181 114.2 L181 105.8 Z" fill="#4fb3ff"/>
+<path d="M411 110 L438 110" fill="none" stroke="#4fb3ff" stroke-width="2" stroke-linejoin="round"/><path d="M445 110 L437 114.2 L437 105.8 Z" fill="#4fb3ff"/>
+<path d="M677 110 L772 110" fill="none" stroke="#4fb3ff" stroke-width="2" stroke-linejoin="round"/><path d="M779 110 L771 114.2 L771 105.8 Z" fill="#4fb3ff"/>
+<line x1="728" y1="60" x2="728" y2="294" stroke="#9aa0a6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="728" y="50" font-size="12" fill="#e8eaed" text-anchor="middle">nulla lascia la tua macchina finché la descrizione non passa</text>
+<line x1="300" y1="151" x2="300" y2="169" stroke="#e06c6c" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="190" y="170" width="220" height="124" rx="6" fill="#2b2b2b" stroke="#e06c6c" stroke-width="1.4"/>
+<text x="202" y="190" font-size="12" fill="#9aa0a6">si ferma qui, ad esempio</text>
+<text x="202" y="212" font-family="Consolas,DejaVu Sans Mono,Menlo,monospace" font-size="12" fill="#e8eaed" xml:space="preserve">Connects&lt;Sensor,</text>
+<text x="202" y="228" font-family="Consolas,DejaVu Sans Mono,Menlo,monospace" font-size="12" fill="#e8eaed" xml:space="preserve">         Colector&gt;</text>
+<text x="202" y="252" font-size="12" fill="#e06c6c">→ tipo sconosciuto</text>
+<line x1="561" y1="151" x2="561" y2="169" stroke="#e06c6c" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="446" y="170" width="230" height="124" rx="6" fill="#2b2b2b" stroke="#e06c6c" stroke-width="1.4"/>
+<text x="458" y="190" font-size="12" fill="#9aa0a6">si ferma qui, ad esempio</text>
+<text x="458" y="212" font-size="12" fill="#e8eaed">entrambi i lati guidano uno stato</text>
+<text x="458" y="229" font-size="12" fill="#e8eaed">uno stato prende in carico un pack due volte</text>
+<text x="458" y="246" font-size="12" fill="#e8eaed">MinMax(5, 5): un solo valore</text>
+<text x="458" y="263" font-size="12" fill="#e8eaed">A(1_000, 1_100): un varint</text>
+<text x="458" y="280" font-size="12" fill="#e8eaed" xml:space="preserve">  il cui intervallo sta in un byte</text>
+<line x1="858" y1="133" x2="858" y2="169" stroke="#f2c14e" stroke-width="1.4" stroke-dasharray="3 3"/>
+<rect x="780" y="170" width="156" height="124" rx="6" fill="#2b2b2b" stroke="#f2c14e" stroke-width="1.4"/>
+<text x="792" y="194" font-size="12" fill="#e8eaed">le due estremità</text>
+<text x="792" y="211" font-size="12" fill="#e8eaed">di una connessione</text>
+<text x="792" y="228" font-size="12" fill="#e8eaed">da una dichiarazione:</text>
+<text x="792" y="245" font-size="12" fill="#e8eaed">un tipo incompatibile</text>
+<text x="792" y="262" font-size="12" fill="#e8eaed">tra due host</text>
+<text x="792" y="279" font-size="12" fill="#e8eaed">non si può scrivere</text>
+</g>
+</svg>

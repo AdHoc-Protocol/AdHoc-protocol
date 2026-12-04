@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360" role="img" aria-labelledby="dev28packstage-t dev28packstage-d">
+<title id="dev28packstage-t">一部の pack だけを暗号化：[ChaCha20] ステージ</title>
+<desc id="dev28packstage-d">Host A and host B on a connection with no transport encryption. Both seat the same key, id, key and nonce, in the keyring with Keyring.seat. Three packs pass: Position in plain bytes, Salary marked [ChaCha20], which carries 12 bytes in clear, the key id and a sequence, then its ciphertext, and Position again in plain bytes. ChaCha20 alone has no tag: a byte changed on the line opens to other bytes, without an error.</desc>
+<rect width="980" height="360" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,Yu Gothic UI,Meiryo,Hiragino Sans,Noto Sans CJK JP,DejaVu Sans,Helvetica,Arial,sans-serif">
+<text xml:space="preserve" x="24" y="36" font-size="16" fill="#e8eaed" font-weight="700">一部の pack だけを暗号化：[ChaCha20] ステージ</text>
+<text xml:space="preserve" x="24" y="56" font-size="12" fill="#9aa0a6">トランスポート暗号化のない接続。一部の pack は読まれてはならない</text>
+<rect x="30" y="84" width="150" height="130" rx="8" fill="#30343a" stroke="#8c9198" stroke-width="1.6"/>
+<text xml:space="preserve" x="105" y="106" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">ホスト A</text>
+<text xml:space="preserve" x="105" y="132" font-size="12" fill="#9aa0a6" text-anchor="middle">キーリング</text>
+<text xml:space="preserve" x="105" y="152" font-size="12" fill="#f2c14e" text-anchor="middle" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">( id, key, iv )</text>
+<text xml:space="preserve" x="105" y="190" font-size="11" fill="#9aa0a6" text-anchor="middle" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">Keyring.seat</text>
+<text xml:space="preserve" x="105" y="204" font-size="11" fill="#9aa0a6" text-anchor="middle" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">( conn, key )</text>
+<rect x="800" y="84" width="150" height="130" rx="8" fill="#30343a" stroke="#8c9198" stroke-width="1.6"/>
+<text xml:space="preserve" x="875" y="106" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">ホスト B</text>
+<text xml:space="preserve" x="875" y="132" font-size="12" fill="#9aa0a6" text-anchor="middle">キーリング</text>
+<text xml:space="preserve" x="875" y="152" font-size="12" fill="#f2c14e" text-anchor="middle" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">( id, key, iv )</text>
+<text xml:space="preserve" x="875" y="190" font-size="11" fill="#9aa0a6" text-anchor="middle" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">Keyring.seat</text>
+<text xml:space="preserve" x="875" y="204" font-size="11" fill="#9aa0a6" text-anchor="middle" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,monospace">( conn, key )</text>
+<line x1="180.0" y1="150.0" x2="792.0" y2="150.0" stroke="#8c9198" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polygon points="800.0,150.0 790.0,144.5 790.0,155.5" fill="#8c9198"/>
+<text xml:space="preserve" x="490" y="116" font-size="12" fill="#9aa0a6" text-anchor="middle">トランスポート暗号化なし</text>
+<rect x="215" y="138" width="110" height="24" rx="3" fill="#30343a" stroke="#8c9198" stroke-width="1.2"/>
+<text xml:space="preserve" x="270" y="155" font-size="12" fill="#e8eaed" text-anchor="middle">Position</text>
+<text xml:space="preserve" x="270" y="184" font-size="12" fill="#9aa0a6" text-anchor="middle">平文</text>
+<rect x="400" y="138" width="44" height="24" rx="3" fill="#30343a" stroke="#8c9198" stroke-width="1.2"/>
+<text xml:space="preserve" x="422" y="155" font-size="11" fill="#e8eaed" text-anchor="middle">12</text>
+<rect x="444" y="138" width="110" height="24" rx="3" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.2"/>
+<text xml:space="preserve" x="499" y="155" font-size="12" fill="#e8eaed" text-anchor="middle">Salary</text>
+<text xml:space="preserve" x="477" y="184" font-size="12" fill="#9aa0a6" text-anchor="middle">[ChaCha20]：id + 連番は</text>
+<text xml:space="preserve" x="477" y="200" font-size="12" fill="#9aa0a6" text-anchor="middle">平文、その後に暗号文</text>
+<rect x="640" y="138" width="110" height="24" rx="3" fill="#30343a" stroke="#8c9198" stroke-width="1.2"/>
+<text xml:space="preserve" x="695" y="155" font-size="12" fill="#e8eaed" text-anchor="middle">Position</text>
+<text xml:space="preserve" x="695" y="184" font-size="12" fill="#9aa0a6" text-anchor="middle">平文</text>
+<rect x="270" y="238" width="440" height="56" rx="8" fill="#4a2a2a" stroke="#e06c6c" stroke-width="1.6"/>
+<text xml:space="preserve" x="490" y="262" font-size="12" fill="#e8eaed" text-anchor="middle">ChaCha20 単体にはタグがない：回線上で変えられたバイトは</text>
+<text xml:space="preserve" x="490" y="277" font-size="12" fill="#f2b8b5" text-anchor="middle">エラーなしで別のバイトに復号される</text>
+<text xml:space="preserve" x="24" y="326" font-size="12" fill="#9aa0a6">回線上に攻撃者がいる可能性がある場合は、Noise トランスポートを使います。すべてを封印してチェックし、ステージは 2 番目のレイヤーになります。</text>
+<text xml:space="preserve" x="24" y="344" font-size="12" fill="#9aa0a6">鍵は両側で同じ：2 つの X25519 鍵からの Crypto.pairKey、または両側が共有する任意の秘密。</text>
+</g>
+</svg>

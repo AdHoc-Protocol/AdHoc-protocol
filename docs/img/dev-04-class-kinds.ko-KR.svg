@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" role="img">
+<title>왼쪽의 클래스 선언 하나에서 그 클래스가 될 수 있는 결과로 화살표 여섯 개가 나갑니다. 인스턴스 필드가 있는 클래스는 송신 가능한 pack이 됩니다. 인스턴스 필드가 없는 클래스는 분기가 보내면 빈 pack이 되고(id만 전송되며, 필드로 쓰면 bool), 그렇지 않으면 와이어 ID가 없는 상수 집합이 됩니다. 유일한 필드의 이름이 TYPEDEF인 클래스는 타입 별칭이 되고, DateTimeDef, TimeSpanDef 또는 Duration을 구현하는 클래스는 시간 타입이 됩니다. 둘 다 필드 타입으로만 쓰입니다. FieldsInjectInto, HeaderFor 또는 Modify를 구현하는 클래스는 구성 구문이 되며, 송신되지 않고 필드 타입도 되지 않습니다. 송신 가능한 결과는 주황색, 컴파일 시간 결과는 회색입니다</title>
+<rect width="980" height="520" rx="10" fill="#2b2b2b"/>
+<text x="24" y="40" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#e8eaed">명세의 클래스가 무엇이 되는가</text>
+<rect x="700" y="27" width="14" height="14" rx="2" fill="#3a2c20" stroke="#e8833a" stroke-width="1.6"/>
+<text x="722" y="39" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#e8eaed">송신 가능</text>
+<rect x="826" y="27" width="14" height="14" rx="2" fill="#262626" stroke="#6a6e72" stroke-width="1.6"/>
+<text x="848" y="39" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">컴파일 시간 전용</text>
+<rect x="24" y="231" width="156" height="60" rx="4" fill="#232323" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="102" y="267" font-family="Consolas,Malgun Gothic,DejaVu Sans Mono,Menlo,monospace" font-size="16" fill="#e8eaed" text-anchor="middle">class X { ... }</text>
+<line x1="180" y1="261" x2="212" y2="261" stroke="#9aa0a6" stroke-width="1.6"/>
+<line x1="212" y1="96" x2="212" y2="426" stroke="#9aa0a6" stroke-width="1.6"/>
+<line x1="212" y1="96" x2="548" y2="96" stroke="#e8833a" stroke-width="1.6"/>
+<path d="M556 96 L547 91.5 L547 100.5 Z" fill="#e8833a"/>
+<text x="228" y="88" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">인스턴스 필드 있음</text>
+<rect x="556" y="71" width="400" height="50" rx="4" fill="#3a2c20" stroke="#e8833a" stroke-width="1.6"/>
+<text x="572" y="92" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8eaed">pack</text>
+<text x="572" y="111" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#e8eaed">분기가 보낼 수 있음, 필드 타입으로도 사용</text>
+<line x1="212" y1="162" x2="548" y2="162" stroke="#e8833a" stroke-width="1.6"/>
+<path d="M556 162 L547 157.5 L547 166.5 Z" fill="#e8833a"/>
+<text x="228" y="154" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">인스턴스 필드 없음, 분기가 보냄</text>
+<rect x="556" y="137" width="400" height="50" rx="4" fill="#3a2c20" stroke="#e8833a" stroke-width="1.6"/>
+<text x="572" y="158" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8eaed">빈 pack</text>
+<text x="572" y="177" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#e8eaed">싱글턴: 와이어에는 id만, 필드로는 bool</text>
+<line x1="212" y1="228" x2="548" y2="228" stroke="#9aa0a6" stroke-width="1.6"/>
+<path d="M556 228 L547 223.5 L547 232.5 Z" fill="#9aa0a6"/>
+<text x="228" y="220" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">인스턴스 필드 없음, 보내는 분기 없음</text>
+<rect x="556" y="203" width="400" height="50" rx="4" fill="#262626" stroke="#6a6e72" stroke-width="1.4"/>
+<text x="572" y="224" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#9aa0a6">상수 집합</text>
+<text x="572" y="243" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">와이어 ID 없음, 생성되는 pack 없음</text>
+<line x1="212" y1="294" x2="548" y2="294" stroke="#9aa0a6" stroke-width="1.6"/>
+<path d="M556 294 L547 289.5 L547 298.5 Z" fill="#9aa0a6"/>
+<text x="228" y="286" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">필드 하나, 이름은 TYPEDEF</text>
+<rect x="556" y="269" width="400" height="50" rx="4" fill="#262626" stroke="#6a6e72" stroke-width="1.4"/>
+<text x="572" y="290" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#9aa0a6">타입 별칭(TYPEDEF)</text>
+<text x="572" y="309" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">필드 타입 전용</text>
+<line x1="212" y1="360" x2="548" y2="360" stroke="#9aa0a6" stroke-width="1.6"/>
+<path d="M556 360 L547 355.5 L547 364.5 Z" fill="#9aa0a6"/>
+<text x="228" y="352" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">: DateTimeDef / TimeSpanDef / Duration</text>
+<rect x="556" y="335" width="400" height="50" rx="4" fill="#262626" stroke="#6a6e72" stroke-width="1.4"/>
+<text x="572" y="356" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#9aa0a6">시간 타입</text>
+<text x="572" y="375" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">필드 타입 전용</text>
+<line x1="212" y1="426" x2="548" y2="426" stroke="#9aa0a6" stroke-width="1.6"/>
+<path d="M556 426 L547 421.5 L547 430.5 Z" fill="#9aa0a6"/>
+<text x="228" y="418" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">: FieldsInjectInto / HeaderFor / Modify</text>
+<rect x="556" y="401" width="400" height="50" rx="4" fill="#262626" stroke="#6a6e72" stroke-width="1.4"/>
+<text x="572" y="422" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#9aa0a6">구성 구문</text>
+<text x="572" y="441" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">송신 안 됨, 필드 타입 아님</text>
+<text x="24" y="482" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">회색 종류를 나열한 분기가 있으면 agent가 멈춥니다. 범위 선택(@Project, @Host, pack 범위, Pack Set 필터)은 회색 종류를 건너뜁니다.</text>
+<text x="24" y="502" font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">주황색 pack은 분기가 선택할 때만 와이어 ID를 받습니다. 필드 타입으로만 쓰이면 부모 pack 안에 담겨 전송됩니다.</text>
+</svg>

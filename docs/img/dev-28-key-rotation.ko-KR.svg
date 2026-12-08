@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" role="img" aria-labelledby="dev28keyrotation-t dev28keyrotation-d">
+<title id="dev28keyrotation-t">서버의 새 키</title>
+<desc id="dev28keyrotation-d">Two timelines. Two listeners for a while: the old key serves port 7000 while a new key starts on port 7001; old clients keep dialing 7000, updated clients dial 7001; when the old clients are gone port 7000 closes. A client that knows both keys: the connection runs Noise XX, and the server&#39;s region noise_keys gives its old secret, then the new one; the clients, updated first, accept either key in their region noise_peer, so both before and after the switch they connect. A key that leaked is changed at once, and the clients that pin it stop connecting.</desc>
+<rect width="980" height="420" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,DejaVu Sans,Helvetica,Arial,sans-serif">
+<text xml:space="preserve" x="24" y="36" font-size="16" fill="#e8eaed" font-weight="700">서버의 새 키</text>
+<text xml:space="preserve" x="24" y="56" font-size="12" fill="#9aa0a6">클라이언트는 키 하나를 고정합니다: NK에서 키를 바꾸면 업데이트 전 클라이언트가 모두 차단됩니다. 방법은 두 가지</text>
+<text xml:space="preserve" x="24" y="96" font-size="13" fill="#e8eaed" font-weight="700">한동안 리스너 두 개</text>
+<text xml:space="preserve" x="24" y="128" font-size="12" fill="#9aa0a6">이전 클라이언트</text>
+<text xml:space="preserve" x="24" y="163" font-size="12" fill="#9aa0a6">업데이트된 클라이언트</text>
+<rect x="220" y="112" width="480" height="24" rx="4" fill="#4a3a26" stroke="#f2a44e" stroke-width="1.2"/>
+<text xml:space="preserve" x="232" y="128" font-size="12" fill="#e8eaed">포트 7000: 이전 키</text>
+<rect x="420" y="147" width="530" height="24" rx="4" fill="#26382c" stroke="#6fbf7f" stroke-width="1.2"/>
+<text xml:space="preserve" x="432" y="163" font-size="12" fill="#e8eaed">포트 7001: 새 키</text>
+<line x1="130.0" y1="124.0" x2="208.0" y2="124.0" stroke="#8c9198" stroke-width="1.8"/>
+<polygon points="216.0,124.0 206.0,118.5 206.0,129.5" fill="#8c9198"/>
+<line x1="160.0" y1="159.0" x2="408.0" y2="159.0" stroke="#8c9198" stroke-width="1.8"/>
+<polygon points="416.0,159.0 406.0,153.5 406.0,164.5" fill="#8c9198"/>
+<line x1="420.0" y1="104.0" x2="420.0" y2="184.0" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text xml:space="preserve" x="420" y="200" font-size="12" fill="#f2c14e" text-anchor="middle">새 포트에 새 키</text>
+<line x1="700.0" y1="104.0" x2="700.0" y2="184.0" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text xml:space="preserve" x="700" y="200" font-size="12" fill="#f2c14e" text-anchor="middle">이전 클라이언트가 사라짐: 7000 닫힘</text>
+<text xml:space="preserve" x="24" y="252" font-size="13" fill="#e8eaed" font-weight="700">두 키를 모두 아는 클라이언트</text>
+<text xml:space="preserve" x="24" y="270" font-size="12" fill="#b58cf0" font-family="Consolas,Malgun Gothic,DejaVu Sans Mono,monospace">Noise XX</text>
+<text xml:space="preserve" x="24" y="288" font-size="12" fill="#9aa0a6">서버</text>
+<text xml:space="preserve" x="24" y="323" font-size="12" fill="#9aa0a6">클라이언트</text>
+<rect x="220" y="272" width="340" height="24" rx="4" fill="#4a3a26" stroke="#f2a44e" stroke-width="1.2"/>
+<text xml:space="preserve" x="232" y="288" font-size="12" fill="#e8eaed" font-family="Consolas,Malgun Gothic,DejaVu Sans Mono,monospace">noise_keys: 이전 비밀 키</text>
+<rect x="560" y="272" width="390" height="24" rx="4" fill="#26382c" stroke="#6fbf7f" stroke-width="1.2"/>
+<text xml:space="preserve" x="572" y="288" font-size="12" fill="#e8eaed" font-family="Consolas,Malgun Gothic,DejaVu Sans Mono,monospace">noise_keys: 새 비밀 키</text>
+<rect x="220" y="307" width="730" height="24" rx="4" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.2"/>
+<text xml:space="preserve" x="232" y="323" font-size="11.5" fill="#e8eaed" font-family="Consolas,Malgun Gothic,DejaVu Sans Mono,monospace">noise_peer: key == OLD || key == NEW, 전환 전에 먼저 업데이트</text>
+<line x1="560.0" y1="262.0" x2="560.0" y2="344.0" stroke="#f2c14e" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text xml:space="preserve" x="560" y="360" font-size="12" fill="#f2c14e" text-anchor="middle">전환: 모든 클라이언트가 계속 연결됨</text>
+<line x1="220.0" y1="380.0" x2="942.0" y2="380.0" stroke="#4a4a4a" stroke-width="1.2"/>
+<polygon points="950.0,380.0 940.0,374.5 940.0,385.5" fill="#4a4a4a"/>
+<text xml:space="preserve" x="940" y="372" font-size="12" fill="#9aa0a6" text-anchor="end">시간</text>
+<text xml:space="preserve" x="24" y="406" font-size="12" fill="#9aa0a6">유출된 키는 즉시 바꿉니다: 그 키를 아직 고정한 클라이언트는 연결하지 못하며, 그것이 목적입니다.</text>
+</g>
+</svg>

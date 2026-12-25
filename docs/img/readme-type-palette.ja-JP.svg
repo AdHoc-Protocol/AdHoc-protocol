@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 576" width="980" height="576" role="img" aria-labelledby="title desc">
+<title id="title">フィールドのワイヤー上のコスト</title>
+<desc id="desc">Sixteen cards, each a kind of field value with its declaration and its cost on the wire: flag, number in a range, optional value, enum, text, fixed-size raw bytes, list, map and set, nested pack, one of several, event, moment, moment in a range, duration, a stream of any size, and constants and attributes that never travel.</desc>
+<rect width="980" height="576" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,Yu Gothic UI,Meiryo,Hiragino Sans,Noto Sans CJK JP,DejaVu Sans,Helvetica,Arial,sans-serif">
+<text x="24" y="34" font-size="16" fill="#e8eaed" font-weight="700">フィールドのワイヤー上のコスト</text>
+<text x="956" y="34" font-size="12" fill="#9aa0a6" text-anchor="end">すべてのサイズに宣言された最大値がある</text>
+<rect x="16" y="50" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="30" y="74" font-size="14" fill="#e8eaed" font-weight="700">フラグ</text>
+<text x="30" y="97" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">bool on;</text>
+<text x="30" y="118" font-size="12" fill="#9aa0a6">bool? は 2 ビット</text>
+<text x="30" y="146" font-size="14" fill="#4fb3ff">1 ビット</text>
+<rect x="256" y="50" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="270" y="74" font-size="14" fill="#e8eaed" font-weight="700">範囲内の数値</text>
+<text x="270" y="97" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">[MinMax(-40, 125)] short t;</text>
+<text x="270" y="118" font-size="12" fill="#9aa0a6">-40 … 125：166 個の値</text>
+<text x="270" y="146" font-size="14" fill="#4fb3ff">1 バイト</text>
+<rect x="496" y="50" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="510" y="74" font-size="14" fill="#e8eaed" font-weight="700">省略可能な値</text>
+<text x="510" y="97" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">uint? retries;</text>
+<text x="510" y="118" font-size="12" fill="#9aa0a6">あり：ビット + 4 バイト</text>
+<text x="510" y="146" font-size="14" fill="#4fb3ff">なし：1 ビット</text>
+<rect x="736" y="50" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="750" y="74" font-size="14" fill="#e8eaed" font-weight="700">列挙型</text>
+<text x="750" y="97" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">Payment payment;</text>
+<text x="750" y="118" font-size="12" fill="#9aa0a6">Card, Cash, Voucher</text>
+<text x="750" y="146" font-size="14" fill="#4fb3ff">2 ビットのコード値</text>
+<rect x="16" y="172" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="30" y="196" font-size="14" fill="#e8eaed" font-weight="700">テキスト</text>
+<text x="30" y="219" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">[D(+64)] string note;</text>
+<text x="30" y="240" font-size="12" fill="#9aa0a6">UTF-16 コード単位</text>
+<text x="30" y="268" font-size="14" fill="#4fb3ff">個数 + 1 文字 1-3 B</text>
+<rect x="164" y="181" width="70" height="20" rx="10" fill="#3a2c20" stroke="#e8833a" stroke-width="1.3"/><text x="199" y="195.3" font-size="12" fill="#e8833a" text-anchor="middle">≤ 64 文字</text>
+<rect x="256" y="172" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="270" y="196" font-size="14" fill="#e8eaed" font-weight="700">生バイト、固定サイズ</text>
+<text x="270" y="219" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">[D(32)] Binary[] signature;</text>
+<text x="270" y="240" font-size="12" fill="#9aa0a6">一定の長さ</text>
+<text x="270" y="268" font-size="14" fill="#4fb3ff">32 バイト、長さなし</text>
+<rect x="496" y="172" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="510" y="196" font-size="14" fill="#e8eaed" font-weight="700">リスト</text>
+<text x="510" y="219" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">[D(100)] Item[,,] items;</text>
+<text x="510" y="240" font-size="12" fill="#9aa0a6">項目として pack</text>
+<text x="510" y="268" font-size="14" fill="#4fb3ff">1 バイトの長さ + 項目</text>
+<rect x="668" y="181" width="46" height="20" rx="10" fill="#3a2c20" stroke="#e8833a" stroke-width="1.3"/><text x="691" y="195.3" font-size="12" fill="#e8833a" text-anchor="middle">≤ 100</text>
+<rect x="736" y="172" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="750" y="196" font-size="14" fill="#e8eaed" font-weight="700">マップ、セット</text>
+<text x="750" y="219" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">[D(+16)] Set&lt;uint&gt; ids;</text>
+<text x="750" y="240" font-size="12" fill="#9aa0a6">Map&lt;K, V&gt; も同じ</text>
+<text x="750" y="268" font-size="14" fill="#4fb3ff">個数 + 項目</text>
+<rect x="914" y="181" width="40" height="20" rx="10" fill="#3a2c20" stroke="#e8833a" stroke-width="1.3"/><text x="934" y="195.3" font-size="12" fill="#e8833a" text-anchor="middle">≤ 16</text>
+<rect x="16" y="294" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="30" y="318" font-size="14" fill="#e8eaed" font-weight="700">入れ子の pack</text>
+<text x="30" y="341" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">Item item;</text>
+<text x="30" y="362" font-size="12" fill="#9aa0a6">フィールドとしての pack</text>
+<text x="30" y="390" font-size="14" fill="#4fb3ff">その場に配置、pack ID なし</text>
+<rect x="256" y="294" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="270" y="318" font-size="14" fill="#e8eaed" font-weight="700">複数のうち 1 つ</text>
+<text x="270" y="341" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">string? text; ulong? amount;</text>
+<text x="270" y="362" font-size="12" fill="#9aa0a6">省略可能なフィールドの pack</text>
+<text x="270" y="390" font-size="14" fill="#4fb3ff">未設定 1 つにつき 1 ビット</text>
+<rect x="496" y="294" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="510" y="318" font-size="14" fill="#e8eaed" font-weight="700">イベント</text>
+<text x="510" y="341" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">class Shipped { }</text>
+<text x="510" y="362" font-size="12" fill="#9aa0a6">分岐が送る空の pack</text>
+<text x="510" y="390" font-size="14" fill="#4fb3ff">pack ID のみ</text>
+<rect x="736" y="294" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="750" y="318" font-size="14" fill="#e8eaed" font-weight="700">時刻</text>
+<text x="750" y="341" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">DateTime placed;</text>
+<text x="750" y="362" font-size="12" fill="#9aa0a6">1970 年からの ms</text>
+<text x="750" y="390" font-size="14" fill="#4fb3ff">6 バイト</text>
+<rect x="16" y="416" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="30" y="440" font-size="14" fill="#e8eaed" font-weight="700">範囲内の時刻</text>
+<text x="30" y="463" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">Seconds50Years joined;</text>
+<text x="30" y="484" font-size="12" fill="#9aa0a6">DateTimeDef：2000-2050、1 s</text>
+<text x="30" y="512" font-size="14" fill="#4fb3ff">4 バイト</text>
+<rect x="256" y="416" width="228" height="112" rx="8" fill="#333436" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="270" y="440" font-size="14" fill="#e8eaed" font-weight="700">期間</text>
+<text x="270" y="463" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">RequestLatency latency;</text>
+<text x="270" y="484" font-size="12" fill="#9aa0a6">Duration：≤ 30 000 × 19 ms</text>
+<text x="270" y="512" font-size="14" fill="#4fb3ff">2 バイト</text>
+<rect x="496" y="416" width="228" height="112" rx="8" fill="#333436" stroke="#a06fd0" stroke-width="1.6"/>
+<text x="510" y="440" font-size="14" fill="#e8eaed" font-weight="700">任意サイズのバイト</text>
+<text x="510" y="463" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">[S(500_000_000)] Stream v;</text>
+<text x="510" y="484" font-size="12" fill="#9aa0a6">チャンク分割、データソースの終わりで終わる</text>
+<text x="510" y="512" font-size="14" fill="#4fb3ff">一定のメモリ</text>
+<rect x="624" y="425" width="90" height="20" rx="10" fill="#3a2c20" stroke="#e8833a" stroke-width="1.3"/><text x="669" y="439.3" font-size="12" fill="#e8833a" text-anchor="middle">上限、両側</text>
+<rect x="736" y="416" width="228" height="112" rx="8" fill="#2e2f30" stroke="#9aa0a6" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="750" y="440" font-size="14" fill="#e8eaed" font-weight="700">ワイヤーに載らない</text>
+<text x="750" y="463" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">const byte MAX = 100;</text>
+<text x="750" y="482" font-family="Consolas,Yu Gothic UI,DejaVu Sans Mono,Menlo,monospace" font-size="13" fill="#e8eaed" xml:space="preserve">[Retention(30)]</text>
+<text x="750" y="512" font-size="14" fill="#9aa0a6">0 バイト：コンパイル時に埋め込み</text>
+<rect x="910" y="425" width="44" height="20" rx="5" fill="#26384d" stroke="#4fb3ff" stroke-width="1.2"/>
+<text data-ok="1" x="932" y="439.3" font-size="12" fill="#4fb3ff" text-anchor="middle">ワイヤー</text>
+<g data-nocheck="1"><line x1="907" y1="442" x2="957" y2="428" stroke="#e8833a" stroke-width="1.8"/></g>
+<text x="24" y="556" font-size="12" fill="#4fb3ff">1 バイト</text>
+<text x="66" y="556" font-size="12" fill="#9aa0a6">送られるもの</text>
+<rect x="154" y="545" width="26" height="14" rx="7" fill="#3a2c20" stroke="#e8833a" stroke-width="1.3"/>
+<text x="186" y="556" font-size="12" fill="#9aa0a6">宣言された最大値</text>
+<rect x="311" y="545" width="26" height="14" rx="3" fill="none" stroke="#9aa0a6" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="343" y="556" font-size="12" fill="#9aa0a6">送られない：すべてのホストにコンパイル</text>
+<rect x="571" y="545" width="26" height="14" rx="3" fill="#333436" stroke="#a06fd0" stroke-width="1.5"/>
+<text x="603" y="556" font-size="12" fill="#9aa0a6">コンジット：バイトは通過し、保持されない</text>
+</g>
+</svg>

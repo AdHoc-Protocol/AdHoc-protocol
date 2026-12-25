@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 490" width="980" height="490" role="img" aria-labelledby="dev28chainpath-t dev28chainpath-d">
+<title id="dev28chainpath-t">Senden und Empfangen durch eine Kette</title>
+<desc id="dev28chainpath-d">Sending: the generated code serializes packs into the buffer past the room left for headers; each layer notes its step - Noise seals records, WebSocket writes the frame header and on a client masks, TLS seals the record; one native call runs the steps in order, in place; one write sends the buffer as it is. Receiving: one read fills the receive buffer; one native call opens the TLS records, cuts the frames, unmasks and opens the Noise records in place; a table says where the pieces of plaintext lie, with no copy to join them; the generated code reads the packs from the pieces. Control frames go to the WebSocket decoder; a record longer than the buffer takes a whole-record buffer of the loop's pool while it lasts; the only bytes moved are those of a Noise record cut by the edge of a frame or a TLS record.</desc>
+<rect width="980" height="490" rx="10" fill="#2b2b2b"/>
+<g font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif">
+<text xml:space="preserve" x="24" y="36" font-size="16" fill="#e8eaed" font-weight="700">Senden und Empfangen durch eine Kette</text>
+<text xml:space="preserve" x="24" y="56" font-size="12" fill="#9aa0a6">Die Schichten werden in Ihrer Sprache gewählt; die Arbeit an den Bytes ist ein nativer Aufruf je Puffer und Richtung</text>
+<text xml:space="preserve" x="24" y="86" font-size="13" fill="#e8eaed" font-weight="700">Senden</text>
+<rect x="24" y="96" width="210" height="118" rx="8" fill="#232323" stroke="#4a4a4a" stroke-width="1.6"/>
+<text xml:space="preserve" x="129" y="120" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">1. Serialisieren</text>
+<text xml:space="preserve" x="38" y="144" font-size="11.5" fill="#e8eaed">generierter Code schreibt Packs</text>
+<text xml:space="preserve" x="38" y="159" font-size="11.5" fill="#e8eaed">in den Puffer, hinter den</text>
+<text xml:space="preserve" x="38" y="174" font-size="11.5" fill="#e8eaed">Platz für die Header</text>
+<line x1="234.0" y1="155.0" x2="256.0" y2="155.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="264.0,155.0 254.0,149.5 254.0,160.5" fill="#8c9198"/>
+<rect x="264" y="96" width="210" height="118" rx="8" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.6"/>
+<text xml:space="preserve" x="369" y="120" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">2. Schritte notieren</text>
+<text xml:space="preserve" x="278" y="144" font-size="11.5" fill="#e8eaed">Noise: Records versiegeln</text>
+<text xml:space="preserve" x="278" y="159" font-size="11.5" fill="#e8eaed">WebSocket: Frame-Header,</text>
+<text xml:space="preserve" x="278" y="174" font-size="11.5" fill="#e8eaed">  Maske beim Client</text>
+<text xml:space="preserve" x="278" y="189" font-size="11.5" fill="#e8eaed">TLS: Record versiegeln</text>
+<line x1="474.0" y1="155.0" x2="496.0" y2="155.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="504.0,155.0 494.0,149.5 494.0,160.5" fill="#8c9198"/>
+<rect x="504" y="96" width="210" height="118" rx="8" fill="#26382c" stroke="#6fbf7f" stroke-width="1.6"/>
+<text xml:space="preserve" x="609" y="120" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">3. Ein nativer Aufruf</text>
+<text xml:space="preserve" x="518" y="144" font-size="11.5" fill="#e8eaed">führt die Schritte nacheinander aus,</text>
+<text xml:space="preserve" x="518" y="159" font-size="11.5" fill="#e8eaed">an Ort und Stelle, im Puffer</text>
+<line x1="714.0" y1="155.0" x2="736.0" y2="155.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="744.0,155.0 734.0,149.5 734.0,160.5" fill="#8c9198"/>
+<rect x="744" y="96" width="210" height="118" rx="8" fill="#30343a" stroke="#8c9198" stroke-width="1.6"/>
+<text xml:space="preserve" x="849" y="120" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">4. Ein Schreibvorgang</text>
+<text xml:space="preserve" x="758" y="144" font-size="11.5" fill="#e8eaed">der Puffer geht so, wie er ist,</text>
+<text xml:space="preserve" x="758" y="159" font-size="11.5" fill="#e8eaed">an den Socket</text>
+<text xml:space="preserve" x="24" y="260" font-size="13" fill="#e8eaed" font-weight="700">Empfangen</text>
+<rect x="24" y="270" width="210" height="118" rx="8" fill="#30343a" stroke="#8c9198" stroke-width="1.6"/>
+<text xml:space="preserve" x="129" y="294" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">1. Ein Lesevorgang</text>
+<text xml:space="preserve" x="38" y="318" font-size="11.5" fill="#e8eaed">der Socket füllt den</text>
+<text xml:space="preserve" x="38" y="333" font-size="11.5" fill="#e8eaed">Empfangspuffer</text>
+<line x1="234.0" y1="329.0" x2="256.0" y2="329.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="264.0,329.0 254.0,323.5 254.0,334.5" fill="#8c9198"/>
+<rect x="264" y="270" width="210" height="118" rx="8" fill="#26382c" stroke="#6fbf7f" stroke-width="1.6"/>
+<text xml:space="preserve" x="369" y="294" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">2. Ein nativer Aufruf</text>
+<text xml:space="preserve" x="278" y="318" font-size="11.5" fill="#e8eaed">öffnet TLS-Records, zerlegt</text>
+<text xml:space="preserve" x="278" y="333" font-size="11.5" fill="#e8eaed">Frames, demaskiert, öffnet</text>
+<text xml:space="preserve" x="278" y="348" font-size="11.5" fill="#e8eaed">Noise-Records: an Ort und Stelle</text>
+<line x1="474.0" y1="329.0" x2="496.0" y2="329.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="504.0,329.0 494.0,323.5 494.0,334.5" fill="#8c9198"/>
+<rect x="504" y="270" width="210" height="118" rx="8" fill="#3a2f4d" stroke="#b58cf0" stroke-width="1.6"/>
+<text xml:space="preserve" x="609" y="294" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">3. Stücke</text>
+<text xml:space="preserve" x="518" y="318" font-size="11.5" fill="#e8eaed">eine Tabelle, wo der</text>
+<text xml:space="preserve" x="518" y="333" font-size="11.5" fill="#e8eaed">Klartext liegt: keine Kopie</text>
+<text xml:space="preserve" x="518" y="348" font-size="11.5" fill="#e8eaed">zum Verbinden der Stücke</text>
+<line x1="714.0" y1="329.0" x2="736.0" y2="329.0" stroke="#8c9198" stroke-width="2"/>
+<polygon points="744.0,329.0 734.0,323.5 734.0,334.5" fill="#8c9198"/>
+<rect x="744" y="270" width="210" height="118" rx="8" fill="#232323" stroke="#4a4a4a" stroke-width="1.6"/>
+<text xml:space="preserve" x="849" y="294" font-size="13" fill="#e8eaed" text-anchor="middle" font-weight="700">4. Parsen</text>
+<text xml:space="preserve" x="758" y="318" font-size="11.5" fill="#e8eaed">generierter Code liest die</text>
+<text xml:space="preserve" x="758" y="333" font-size="11.5" fill="#e8eaed">Packs aus den Stücken</text>
+<text xml:space="preserve" x="24" y="414" font-size="12" fill="#9aa0a6">· Steuer-Frames (ping, close) gehen an den WebSocket-Decoder</text>
+<text xml:space="preserve" x="24" y="431" font-size="12" fill="#9aa0a6">· ein Record, länger als der Puffer, nimmt für seine Dauer einen Puffer für ganze Records aus dem Pool der Schleife</text>
+<text xml:space="preserve" x="24" y="448" font-size="12" fill="#9aa0a6">· die einzigen verschobenen Bytes: ein Noise-Record, den der Rand eines Frames oder TLS-Records schneidet</text>
+<text xml:space="preserve" x="24" y="474" font-size="11.5" fill="#9aa0a6">Java, C#, Rust, C, C++, Swift, Python, Dart: in adhoc-crypto auf BoringSSL.   Go: crypto/tls, eine Kopie mehr je Record.   TypeScript: TLS der Plattform, Noise in WebAssembly.</text>
+</g>
+</svg>

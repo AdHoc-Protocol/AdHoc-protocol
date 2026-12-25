@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" role="img">
+<title>Una declaración de clase a la izquierda con seis flechas hacia lo que se convierte. Una clase con campos de instancia se convierte en un pack transmisible. Una clase sin campos de instancia se convierte en un pack vacío si una rama lo envía (solo viaja el id; como campo es un bool); si no, en un conjunto de constantes sin id de transmisión. Una clase cuyo único campo se llama TYPEDEF se convierte en un alias de tipo; una clase que implementa DateTimeDef, TimeSpanDef o Duration se convierte en un tipo de tiempo; ambos son solo tipos de campo. Una clase que implementa FieldsInjectInto, HeaderFor o Modify se convierte en una construcción de composición que nunca se envía y nunca es un tipo de campo. Los resultados transmisibles son naranjas; los de tiempo de compilación, grises</title>
+<rect width="980" height="520" rx="10" fill="#2b2b2b"/>
+<text x="24" y="40" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#e8eaed">En qué se convierte una clase de una descripción</text>
+<rect x="700" y="27" width="14" height="14" rx="2" fill="#3a2c20" stroke="#e8833a" stroke-width="1.6"/>
+<text x="722" y="39" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#e8eaed">transmisible</text>
+<rect x="826" y="27" width="14" height="14" rx="2" fill="#262626" stroke="#6a6e72" stroke-width="1.6"/>
+<text x="848" y="39" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">solo en compilación</text>
+<rect x="24" y="231" width="156" height="60" rx="4" fill="#232323" stroke="#4a4a4a" stroke-width="1.4"/>
+<text x="102" y="267" font-family="Consolas,DejaVu Sans Mono,Menlo,monospace" font-size="16" fill="#e8eaed" text-anchor="middle">class X { ... }</text>
+<line x1="180" y1="261" x2="212" y2="261" stroke="#9aa0a6" stroke-width="1.6"/>
+<line x1="212" y1="96" x2="212" y2="426" stroke="#9aa0a6" stroke-width="1.6"/>
+<line x1="212" y1="96" x2="548" y2="96" stroke="#e8833a" stroke-width="1.6"/>
+<path d="M556 96 L547 91.5 L547 100.5 Z" fill="#e8833a"/>
+<text x="228" y="88" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">tiene campos de instancia</text>
+<rect x="556" y="71" width="400" height="50" rx="4" fill="#3a2c20" stroke="#e8833a" stroke-width="1.6"/>
+<text x="572" y="92" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8eaed">pack</text>
+<text x="572" y="111" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#e8eaed">una rama puede enviarlo; puede ser tipo de campo</text>
+<line x1="212" y1="162" x2="548" y2="162" stroke="#e8833a" stroke-width="1.6"/>
+<path d="M556 162 L547 157.5 L547 166.5 Z" fill="#e8833a"/>
+<text x="228" y="154" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">sin campos de instancia, una rama lo envía</text>
+<rect x="556" y="137" width="400" height="50" rx="4" fill="#3a2c20" stroke="#e8833a" stroke-width="1.6"/>
+<text x="572" y="158" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e8eaed">pack vacío</text>
+<text x="572" y="177" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#e8eaed">singleton: solo el id en la transmisión; como campo: bool</text>
+<line x1="212" y1="228" x2="548" y2="228" stroke="#9aa0a6" stroke-width="1.6"/>
+<path d="M556 228 L547 223.5 L547 232.5 Z" fill="#9aa0a6"/>
+<text x="228" y="220" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">sin campos de instancia, ninguna rama lo envía</text>
+<rect x="556" y="203" width="400" height="50" rx="4" fill="#262626" stroke="#6a6e72" stroke-width="1.4"/>
+<text x="572" y="224" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#9aa0a6">conjunto de constantes</text>
+<text x="572" y="243" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">sin id de transmisión, sin pack generado</text>
+<line x1="212" y1="294" x2="548" y2="294" stroke="#9aa0a6" stroke-width="1.6"/>
+<path d="M556 294 L547 289.5 L547 298.5 Z" fill="#9aa0a6"/>
+<text x="228" y="286" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">un campo, llamado TYPEDEF</text>
+<rect x="556" y="269" width="400" height="50" rx="4" fill="#262626" stroke="#6a6e72" stroke-width="1.4"/>
+<text x="572" y="290" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#9aa0a6">alias de tipo (TYPEDEF)</text>
+<text x="572" y="309" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">solo tipo de campo</text>
+<line x1="212" y1="360" x2="548" y2="360" stroke="#9aa0a6" stroke-width="1.6"/>
+<path d="M556 360 L547 355.5 L547 364.5 Z" fill="#9aa0a6"/>
+<text x="228" y="352" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">: DateTimeDef / TimeSpanDef / Duration</text>
+<rect x="556" y="335" width="400" height="50" rx="4" fill="#262626" stroke="#6a6e72" stroke-width="1.4"/>
+<text x="572" y="356" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#9aa0a6">tipo de tiempo</text>
+<text x="572" y="375" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">solo tipo de campo</text>
+<line x1="212" y1="426" x2="548" y2="426" stroke="#9aa0a6" stroke-width="1.6"/>
+<path d="M556 426 L547 421.5 L547 430.5 Z" fill="#9aa0a6"/>
+<text x="228" y="418" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">: FieldsInjectInto / HeaderFor / Modify</text>
+<rect x="556" y="401" width="400" height="50" rx="4" fill="#262626" stroke="#6a6e72" stroke-width="1.4"/>
+<text x="572" y="422" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#9aa0a6">construcción de composición</text>
+<text x="572" y="441" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">nunca se envía, nunca es tipo de campo</text>
+<text x="24" y="482" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">Una rama que lista una categoría gris detiene al agente. Las selecciones de ámbito (@Project, @Host, ámbito de pack, filtro de Pack Set) omiten las grises.</text>
+<text x="24" y="502" font-family="Segoe UI,DejaVu Sans,Helvetica,Arial,sans-serif" font-size="13" fill="#9aa0a6">Un pack naranja recibe un id de transmisión solo cuando una rama lo selecciona; si solo es tipo de campo, viaja dentro de su padre.</text>
+</svg>
